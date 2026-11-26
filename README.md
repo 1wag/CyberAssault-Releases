@@ -1,4 +1,4 @@
-# 🥷 S4MURAI TOOL | BlackS4murai
+# 🥷 CYBER TOOL | @Cyberassault
 
 ![Version](https://img.shields.io/badge/version-1.0.0-red)
 ![Status](https://img.shields.io/badge/status-Active-green)
@@ -10,7 +10,7 @@
 
 ## ⚠️ AVISO LEGAL Y PROPIEDAD INTELECTUAL (LEER OBLIGATORIAMENTE)
 
-Este repositorio y todo su contenido (incluyendo, pero no limitándose a: código fuente, archivos compilados, scripts de Python, diseño UI/UX, y lógica de negocio) son **PROPIEDAD EXCLUSIVA Y PRIVADA** de **Dereck 867 / S4murai**.
+Este repositorio y todo su contenido (incluyendo, pero no limitándose a: código fuente, archivos compilados, scripts de Python, diseño UI/UX, y lógica de negocio) son **PROPIEDAD EXCLUSIVA Y PRIVADA** de **0x00 Team & @Cyberassault**.
 
 **ESTÁ ESTRICTAMENTE PROHIBIDO:**
 1. **Clonar, descargar o copiar** este repositorio para uso personal o comercial.
@@ -51,5 +51,5 @@ Este software es de distribución cerrada. El único soporte oficial y autorizad
 
 ## © Copyright y Contacto
 
-**© 2024 Dereck 867. Todos los derechos reservados.**
+**© 2026 0x00 Team. Todos los derechos reservados.**
 *Cualquier consulta sobre licencias, permisos o reportes de infracción debe ser dirigida a los canales oficiales del desarrollador.*
