@@ -1,7 +1,7 @@
 # 🥷 CYBER TOOL | @Cyberassault
 
 ![Version](https://img.shields.io/badge/version-1.0.0-red)
-![Status](https://img.shields.io/badge/status-Active-green)
+![Status](https://img.shields.io/badge/status-Inactive-red)
 ![License](https://img.shields.io/badge/license-Proprietary-darkred)
 
 **S4MURAI TOOL** es un software de escritorio de alto rendimiento diseñado para la automatización y gestión avanzada de servidores y cuentas. Construido con una arquitectura moderna (Electron + Python + WebSockets), ofrece herramientas masivas, escáner de tokens y un sistema de licencias seguro en la nube.
